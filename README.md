@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **22 本 / 431 个 Skill**；剩余 5 本未蒸馏，清单见文末。
+- 本次已完成 **23 本 / 448 个 Skill**；剩余 4 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：22 本（编号 m001–m022）
-- 已完成 Skill：431 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：23 本（编号 m001–m023）
+- 已完成 Skill：448 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -36,12 +36,12 @@
 | m020 | 罗宾斯、贾奇《组织行为学》 | m020-big-five-predicts, m020-constructive-vs-destructive-conflict, m020-culture-three-layers, m020-emotion-labor-surface-deep, m020-equity-three-fairness, m020-evidence-audit-three-questions, m020-goal-setting-specific-difficult, m020-groupthink-and-shift, m020-lewin-three-stage, m020-mbti-limits, m020-motivation-self-determination, m020-no-absolute-truth-contingency, m020-ob-diagnosis-five-steps, m020-ob-three-layers, m020-perception-biases-heuristics, m020-power-dependence, m020-systematic-study-not-intuition, m020-team-effectiveness-four |
 | m021 | 迈克尔·波特《竞争优势》 | m021-activity-granularity-arbitrary, m021-attack-defense-strategy, m021-buyer-two-standards, m021-competitor-selection, m021-cost-drivers-ten, m021-cost-two-paths-reframe-vs-compress, m021-differentiation-cost-check, m021-fit-integration-test, m021-linkage-analysis-lock, m021-list-causation-unfalsifiable, m021-position-vs-capability, m021-relationship-real-vs-fake, m021-scope-four-dimensions, m021-segmentation-value-chain-diff, m021-signal-thin-not-different, m021-static-snapshot-limits, m021-stuck-in-the-middle, m021-value-chain-nine-activities |
 | m022 | 迈克尔·波特《竞争战略》 | m022-capacity-expansion-preemption, m022-competitor-four-elements, m022-declining-industry-four-choices, m022-diversification-three-tests, m022-emerging-industry-first-mover, m022-entry-barriers-seven, m022-five-forces-map, m022-focus-niche-defense, m022-fragmented-industry-consolidation, m022-industry-boundary-question, m022-industry-evolution-lifecycle, m022-industry-vs-firm-effect-debate, m022-operational-vs-strategy, m022-platform-sixth-force, m022-positioning-declaration, m022-relationship-test-synergy, m022-strategic-groups-mobility-barriers, m022-three-generic-strategies, m022-vertical-integration-tradeoff |
+| m023 | 切斯特·巴纳德《经理人员的职能》 | m023-authority-acceptance-four, m023-coalition-model-critique, m023-effectivenes-vs-efficiency-barnard, m023-formal-org-vs-crowd, m023-incentive-eight-types, m023-informal-org-three-functions, m023-manager-three-functions, m023-minimal-shared-goal, m023-org-as-cooperative-system, m023-organizational-vs-personal-personality, m023-persuasion-three-ways, m023-power-dimension-missing, m023-questioning-channel-keep, m023-strategic-factor, m023-three-elements-check, m023-willingness-inducement-burden, m023-zone-of-indifference |
 
-## 待续书目（5 本，尚未蒸馏）
+## 待续书目（4 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m023 | 切斯特·巴纳德《经理人员的职能》LY.md |
 | m024 | 瑞·达利欧《原则》LY.md |
 | m025 | 史蒂芬·柯维《高效能人士的七个习惯》LY.md |
 | m026 | 詹姆斯·克利尔《原子习惯》LY.md |

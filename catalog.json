@@ -539,5 +539,27 @@
       "cangjie-m022-three-generic-strategies",
       "cangjie-m022-vertical-integration-tradeoff"
     ]
+  },
+  "m023": {
+    "book": "切斯特·巴纳德《经理人员的职能》",
+    "skills": [
+      "cangjie-m023-authority-acceptance-four",
+      "cangjie-m023-coalition-model-critique",
+      "cangjie-m023-effectivenes-vs-efficiency-barnard",
+      "cangjie-m023-formal-org-vs-crowd",
+      "cangjie-m023-incentive-eight-types",
+      "cangjie-m023-informal-org-three-functions",
+      "cangjie-m023-manager-three-functions",
+      "cangjie-m023-minimal-shared-goal",
+      "cangjie-m023-org-as-cooperative-system",
+      "cangjie-m023-organizational-vs-personal-personality",
+      "cangjie-m023-persuasion-three-ways",
+      "cangjie-m023-power-dimension-missing",
+      "cangjie-m023-questioning-channel-keep",
+      "cangjie-m023-strategic-factor",
+      "cangjie-m023-three-elements-check",
+      "cangjie-m023-willingness-inducement-burden",
+      "cangjie-m023-zone-of-indifference"
+    ]
   }
 }
