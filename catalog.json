@@ -307,5 +307,28 @@
       "cangjie-m012-standard-selection-is-power",
       "cangjie-m012-weak-batna-trap"
     ]
+  },
+  "m013": {
+    "book": "弗雷德里克·温斯洛·泰勒《科学管理原理》",
+    "skills": [
+      "cangjie-m013-attribution-order-system-first",
+      "cangjie-m013-deskilling-risk-check",
+      "cangjie-m013-differential-piece-rate",
+      "cangjie-m013-exception-principle",
+      "cangjie-m013-first-class-man-fit",
+      "cangjie-m013-functional-foremanship",
+      "cangjie-m013-gradual-not-transplant",
+      "cangjie-m013-incentive-signal-design",
+      "cangjie-m013-initiative-vs-science",
+      "cangjie-m013-mental-revolution-increment",
+      "cangjie-m013-metrics-gaming-audit",
+      "cangjie-m013-plan-do-separation",
+      "cangjie-m013-science-over-experience",
+      "cangjie-m013-soldiering-is-system-not-sin",
+      "cangjie-m013-standard-with-version-date",
+      "cangjie-m013-taylor-loop-seven-steps",
+      "cangjie-m013-time-study-standard-task",
+      "cangjie-m013-tool-as-variable-experiment"
+    ]
   }
 }
