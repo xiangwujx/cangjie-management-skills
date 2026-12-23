@@ -171,5 +171,34 @@
       "cangjie-m007-two-axis-matrix",
       "cangjie-m007-village-ten-year-scenario"
     ]
+  },
+  "m008": {
+    "book": "彼得·F.德鲁克《管理的实践》",
+    "skills": [
+      "cangjie-m008-automation-judgment-not-machine",
+      "cangjie-m008-classic-three-questions",
+      "cangjie-m008-create-the-customer",
+      "cangjie-m008-eight-goal-areas",
+      "cangjie-m008-employee-as-resource-not-cost",
+      "cangjie-m008-federal-decentralization",
+      "cangjie-m008-five-step-self-check",
+      "cangjie-m008-hire-the-whole-person",
+      "cangjie-m008-integrity-first-qualification",
+      "cangjie-m008-manager-as-expensive-resource",
+      "cangjie-m008-manager-development-by-work",
+      "cangjie-m008-mbo-vs-kpi-distortion",
+      "cangjie-m008-mission-decade-reask",
+      "cangjie-m008-nonprofit-translation",
+      "cangjie-m008-organ-not-machine",
+      "cangjie-m008-outside-results-inside-cost",
+      "cangjie-m008-profit-as-test-not-purpose",
+      "cangjie-m008-sears-theory-must-update",
+      "cangjie-m008-self-as-enterprise",
+      "cangjie-m008-span-of-managerial-responsibility",
+      "cangjie-m008-spirit-makes-ordinary-extraordinary",
+      "cangjie-m008-structure-follows-strategy",
+      "cangjie-m008-three-tasks-of-management",
+      "cangjie-m008-two-basic-functions-marketing-innovation"
+    ]
   }
 }
