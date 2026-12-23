@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **10 本 / 210 个 Skill**；剩余 17 本未蒸馏，清单见文末。
+- 本次已完成 **11 本 / 232 个 Skill**；剩余 16 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：10 本（编号 m001–m010）
-- 已完成 Skill：210 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：11 本（编号 m001–m011）
+- 已完成 Skill：232 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -24,12 +24,12 @@
 | m008 | 彼得·F.德鲁克《管理的实践》 | m008-automation-judgment-not-machine, m008-classic-three-questions, m008-create-the-customer, m008-eight-goal-areas, m008-employee-as-resource-not-cost, m008-federal-decentralization, m008-five-step-self-check, m008-hire-the-whole-person, m008-integrity-first-qualification, m008-manager-as-expensive-resource, m008-manager-development-by-work, m008-mbo-vs-kpi-distortion, m008-mission-decade-reask, m008-nonprofit-translation, m008-organ-not-machine, m008-outside-results-inside-cost, m008-profit-as-test-not-purpose, m008-sears-theory-must-update, m008-self-as-enterprise, m008-span-of-managerial-responsibility, m008-spirit-makes-ordinary-extraordinary, m008-structure-follows-strategy, m008-three-tasks-of-management, m008-two-basic-functions-marketing-innovation |
 | m009 | 彼得·M.圣吉《第五项修炼》 | m009-advocacy-inquiry-balance, m009-bear-game-structure-not-person, m009-boiled-frog-slow-change, m009-commitment-vs-compliance, m009-creative-tension, m009-defensive-routines-in-team, m009-events-patterns-structure, m009-feedback-delay-and-early-warning, m009-five-disciplines-one-steel-plate, m009-growth-limit, m009-ladder-of-inference, m009-learning-org-not-training-dept, m009-learning-what-direction, m009-left-hand-column, m009-manager-roles-designer-teacher, m009-mental-models-mirror, m009-personal-mastery-definition, m009-seven-learning-disabilities, m009-shared-vision-from-personal, m009-shifting-the-burden, m009-structural-conflict, m009-suspend-assumptions, m009-system-archetypes, m009-team-learning-dialogue |
 | m010 | 查尔斯·都希格《习惯的力量》 | m010-cant-delete-only-replace, m010-community-and-belief, m010-craving-drives-habit, m010-crisis-window-reshape, m010-cue-cluster-not-single, m010-cue-isolation-experiment, m010-data-prediction-ethics, m010-environment-design-over-willpower, m010-find-the-real-reward, m010-four-step-remake, m010-goal-vs-habit-dual-system, m010-habit-log-one-week, m010-habit-loop-three-parts, m010-habit-not-character, m010-if-then-plan-key-moments, m010-keystone-habit, m010-relapse-means-loop-broken, m010-responsibility-with-conditions, m010-reward-not-pleasure, m010-service-counter-run-three-trips, m010-small-wins-fuel, m010-student-night-phone-loop, m010-weak-ties-diffusion, m010-willpower-as-muscle-caution |
+| m011 | 戴尔·卡耐基《人性的弱点》 | m011-ask-instead-of-order, m011-ask-to-get-yes-socratic, m011-dont-argue-win-them, m011-drama-and-challenge, m011-emotional-labor-cost, m011-empathy-not-agreement, m011-field-check-before-tactics, m011-fight-zero-sum-with-procedure, m011-give-a-ladder, m011-goal-check-for-them-or-me, m011-letter-sequence-ask, m011-listen-before-you-speak, m011-marriage-seven-rules-double-direction, m011-nine-steps-change-without-resentment, m011-one-card-one-week, m011-praise-the-act-not-the-person, m011-protect-face-while-naming-fault, m011-remember-name-detail, m011-sequence-not-checklist, m011-start-from-their-gain, m011-stop-criticism, m011-true-praise-vs-flattery |
 
-## 待续书目（17 本，尚未蒸馏）
+## 待续书目（16 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m011 | 戴尔·卡耐基《人性的弱点》LY.md |
 | m012 | 费希尔、尤里《谈判力》LY.md |
 | m013 | 弗雷德里克·温斯洛·泰勒《科学管理原理》@.md |
 | m014 | 高杉尚孝《麦肯锡问题分析与解决技巧》.md |

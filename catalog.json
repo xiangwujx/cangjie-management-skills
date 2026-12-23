@@ -258,5 +258,32 @@
       "cangjie-m010-weak-ties-diffusion",
       "cangjie-m010-willpower-as-muscle-caution"
     ]
+  },
+  "m011": {
+    "book": "戴尔·卡耐基《人性的弱点》",
+    "skills": [
+      "cangjie-m011-ask-instead-of-order",
+      "cangjie-m011-ask-to-get-yes-socratic",
+      "cangjie-m011-dont-argue-win-them",
+      "cangjie-m011-drama-and-challenge",
+      "cangjie-m011-emotional-labor-cost",
+      "cangjie-m011-empathy-not-agreement",
+      "cangjie-m011-field-check-before-tactics",
+      "cangjie-m011-fight-zero-sum-with-procedure",
+      "cangjie-m011-give-a-ladder",
+      "cangjie-m011-goal-check-for-them-or-me",
+      "cangjie-m011-letter-sequence-ask",
+      "cangjie-m011-listen-before-you-speak",
+      "cangjie-m011-marriage-seven-rules-double-direction",
+      "cangjie-m011-nine-steps-change-without-resentment",
+      "cangjie-m011-one-card-one-week",
+      "cangjie-m011-praise-the-act-not-the-person",
+      "cangjie-m011-protect-face-while-naming-fault",
+      "cangjie-m011-remember-name-detail",
+      "cangjie-m011-sequence-not-checklist",
+      "cangjie-m011-start-from-their-gain",
+      "cangjie-m011-stop-criticism",
+      "cangjie-m011-true-praise-vs-flattery"
+    ]
   }
 }
