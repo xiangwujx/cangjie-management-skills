@@ -123,5 +123,30 @@
       "cangjie-m005-time-asset-allocation",
       "cangjie-m005-zero-base-abandon-question"
     ]
+  },
+  "m006": {
+    "book": "彼得·德鲁克《卓有成效的管理者》",
+    "skills": [
+      "cangjie-m006-boundary-conditions",
+      "cangjie-m006-concentration-produces",
+      "cangjie-m006-contribution-question",
+      "cangjie-m006-contribution-three-domains",
+      "cangjie-m006-decision-five-elements",
+      "cangjie-m006-decision-starts-with-opinion",
+      "cangjie-m006-disagreement-before-decision",
+      "cangjie-m006-discipline-to-institution",
+      "cangjie-m006-effectiveness-is-learnable",
+      "cangjie-m006-effectiveness-not-efficiency-misread",
+      "cangjie-m006-feedback-by-looking",
+      "cangjie-m006-four-structural-barriers",
+      "cangjie-m006-job-design-for-ordinary",
+      "cangjie-m006-make-strength-productive",
+      "cangjie-m006-manage-your-boss",
+      "cangjie-m006-planned-abandonment-first",
+      "cangjie-m006-priority-four-criteria",
+      "cangjie-m006-three-candidates-before-appointment",
+      "cangjie-m006-time-log-three-weeks",
+      "cangjie-m006-time-three-steps"
+    ]
   }
 }
