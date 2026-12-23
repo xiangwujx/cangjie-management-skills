@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **18 本 / 359 个 Skill**；剩余 9 本未蒸馏，清单见文末。
+- 本次已完成 **19 本 / 376 个 Skill**；剩余 8 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：18 本（编号 m001–m018）
-- 已完成 Skill：359 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：19 本（编号 m001–m019）
+- 已完成 Skill：376 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -32,12 +32,12 @@
 | m016 | 亨利·法约尔《工业管理与一般管理》 | m016-ability-pyramid-by-level, m016-centralization-is-ratio, m016-control-independence, m016-discipline-as-agreement, m016-esprit-de-corps-against-divide, m016-five-elements-cycle, m016-five-step-org-diagnosis, m016-fourteen-principles-as-diagnosis, m016-initiative-fault-tolerance, m016-management-can-be-taught, m016-management-is-sixth-activity, m016-one-issue-one-owner, m016-order-and-equity, m016-plan-four-qualities, m016-principle-conflict-priority, m016-scalar-chain-gangplank, m016-stability-core-flex, m016-unity-of-command-vs-direction |
 | m017 | 亨利·明茨伯格《管理工作的本质》 | m017-boundary-contact, m017-craft-not-science, m017-description-before-prescription, m017-disturbance-handler, m017-filter-over-amplifier, m017-folklore-vs-facts, m017-info-hub-connector, m017-interruption-source-audit, m017-meaning-blindspot, m017-mis-fantasy, m017-nine-minute-fragmentation, m017-observation-effect-check, m017-oral-media-primary, m017-program-and-schedule, m017-role-gap-check, m017-role-vs-function-validity, m017-small-sample-generalization, m017-ten-roles-map, m017-week-log-audit |
 | m018 | 霍华德·加德纳《领导智慧》 | m018-attention-economy-audience, m018-audience-agency-blindspot, m018-audience-archaeology, m018-direct-vs-indirect-leader, m018-embodiment-check, m018-embodiment-tragedy, m018-failed-leaders-as-evidence, m018-five-story-themes, m018-five-year-old-audience, m018-institutionalize-story, m018-leadership-as-mind-communication, m018-narrative-vs-management, m018-nine-step-story-leadership, m018-six-constants-checklist, m018-story-audit-table, m018-story-core-triplet, m018-story-three-questions, m018-three-guidelines |
+| m019 | 吉姆·柯林斯《从优秀到卓越》 | m019-disciplined-people-thought-action, m019-empty-intersection-shrink, m019-excellence-is-enemy, m019-first-who-then-what, m019-flywheel-push-consistency, m019-flywheel-vs-doom-loop, m019-hedgehog-three-circles, m019-level5-not-charisma, m019-level5-window-mirror, m019-public-sector-adaptation, m019-stockdale-paradox, m019-stop-doing-list, m019-strict-not-cold, m019-survivorship-and-halo-critique, m019-technology-accelerator, m019-three-circle-subtraction, m019-truth-climate |
 
-## 待续书目（9 本，尚未蒸馏）
+## 待续书目（8 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m019 | 吉姆·柯林斯《从优秀到卓越》.md |
 | m020 | 罗宾斯、贾奇《组织行为学》y.md |
 | m021 | 迈克尔·波特《竞争优势》.md |
 | m022 | 迈克尔·波特《竞争战略》Y.md |

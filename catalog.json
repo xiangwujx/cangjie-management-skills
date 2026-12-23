@@ -447,5 +447,27 @@
       "cangjie-m018-story-three-questions",
       "cangjie-m018-three-guidelines"
     ]
+  },
+  "m019": {
+    "book": "吉姆·柯林斯《从优秀到卓越》",
+    "skills": [
+      "cangjie-m019-disciplined-people-thought-action",
+      "cangjie-m019-empty-intersection-shrink",
+      "cangjie-m019-excellence-is-enemy",
+      "cangjie-m019-first-who-then-what",
+      "cangjie-m019-flywheel-push-consistency",
+      "cangjie-m019-flywheel-vs-doom-loop",
+      "cangjie-m019-hedgehog-three-circles",
+      "cangjie-m019-level5-not-charisma",
+      "cangjie-m019-level5-window-mirror",
+      "cangjie-m019-public-sector-adaptation",
+      "cangjie-m019-stockdale-paradox",
+      "cangjie-m019-stop-doing-list",
+      "cangjie-m019-strict-not-cold",
+      "cangjie-m019-survivorship-and-halo-critique",
+      "cangjie-m019-technology-accelerator",
+      "cangjie-m019-three-circle-subtraction",
+      "cangjie-m019-truth-climate"
+    ]
   }
 }
