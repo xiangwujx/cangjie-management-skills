@@ -48,5 +48,28 @@
       "cangjie-m002-whose-assumption-is-common-sense",
       "cangjie-m002-why-until-taken-for-granted"
     ]
+  },
+  "m003": {
+    "book": "芭芭拉·明托《金字塔原理》",
+    "skills": [
+      "cangjie-m003-conclusion-first-assertion",
+      "cangjie-m003-define-problem-r1-r2",
+      "cangjie-m003-diagnosis-tree-nonquestion",
+      "cangjie-m003-five-step-rewrite-one-paragraph",
+      "cangjie-m003-four-checks-tower-bite-split-intro",
+      "cangjie-m003-gongwen-graft-not-replace",
+      "cangjie-m003-headline-is-conclusion",
+      "cangjie-m003-induction-for-speed-deduction-for-proof",
+      "cangjie-m003-one-ruler-mece",
+      "cangjie-m003-oral-three-sentences-report",
+      "cangjie-m003-ppt-one-page-one-point",
+      "cangjie-m003-premature-closure-guard",
+      "cangjie-m003-scqa-story-intro",
+      "cangjie-m003-seven-chunks-split-again",
+      "cangjie-m003-structure-can-mask-emptiness",
+      "cangjie-m003-summary-sentence-must-assert",
+      "cangjie-m003-three-orders-choose-one",
+      "cangjie-m003-vertical-question-answer"
+    ]
   }
 }
