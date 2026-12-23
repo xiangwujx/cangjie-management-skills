@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **4 本 / 79 个 Skill**；剩余 23 本未蒸馏，清单见文末。
+- 本次已完成 **5 本 / 100 个 Skill**；剩余 22 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：4 本（编号 m001–m004）
-- 已完成 Skill：79 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：5 本（编号 m001–m005）
+- 已完成 Skill：100 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -18,12 +18,12 @@
 | m002 | 埃德加·沙因《组织文化与领导力》 | m002-change-sequence-culture-as-result, m002-clinical-five-step-diagnosis, m002-consistency-check-behavior-wins, m002-culture-island-dialogue, m002-culture-not-climate, m002-dual-problem-checklist, m002-external-adaptation-five, m002-implantation-six-mechanisms, m002-internal-integration-six, m002-layers-not-renovation-order, m002-leader-as-prisoner, m002-multi-diagnostician-crosscheck, m002-reward-tells-culture, m002-single-scene-deep-description, m002-subculture-three-types, m002-subculture-translator-role, m002-three-level-inference, m002-unfreeze-condition-check, m002-warning-signals-of-decay, m002-whose-assumption-is-common-sense, m002-why-until-taken-for-granted |
 | m003 | 芭芭拉·明托《金字塔原理》 | m003-conclusion-first-assertion, m003-define-problem-r1-r2, m003-diagnosis-tree-nonquestion, m003-five-step-rewrite-one-paragraph, m003-four-checks-tower-bite-split-intro, m003-gongwen-graft-not-replace, m003-headline-is-conclusion, m003-induction-for-speed-deduction-for-proof, m003-one-ruler-mece, m003-oral-three-sentences-report, m003-ppt-one-page-one-point, m003-premature-closure-guard, m003-scqa-story-intro, m003-seven-chunks-split-again, m003-structure-can-mask-emptiness, m003-summary-sentence-must-assert, m003-three-orders-choose-one, m003-vertical-question-answer |
 | m004 | 彼得·德鲁克《创新与企业家精神》 | m004-creative-imitation-late-mover, m004-customer-centric-limit, m004-demographics-look-ahead, m004-entrepreneur-as-risk-manager, m004-five-principles-three-taboos, m004-four-strategies-by-position, m004-idea-is-not-opportunity, m004-incongruity-change-business-definition, m004-industry-structure-shift, m004-institution-incentive-first, m004-market-is-scorecard, m004-new-business-separate, m004-new-knowledge-window, m004-niche-three-types, m004-opportunity-to-business-five-steps, m004-perception-sell-meaning, m004-process-need-gap, m004-service-institution-mission, m004-seven-sources-scan, m004-start-small-stop-condition, m004-unexpected-success-mine |
+| m005 | 彼得·德鲁克《为成果而管理》 | m005-abandon-while-succeeding, m005-cost-result-pairing, m005-customer-buys-differently, m005-economic-chain-position, m005-efficiency-vs-effectiveness, m005-future-seed-unit, m005-knowledge-work-results, m005-legacy-cost-ceiling, m005-new-unit-not-inherited, m005-noncustomer-interview, m005-opportunity-audit-meeting, m005-outsider-observer-description, m005-problem-to-opportunity-reframe, m005-quarterly-external-calibration, m005-resource-gravity-to-problems, m005-result-area-not-product, m005-result-area-pareto-matrix, m005-results-live-outside, m005-stop-doing-list, m005-time-asset-allocation, m005-zero-base-abandon-question |
 
-## 待续书目（23 本，尚未蒸馏）
+## 待续书目（22 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m005 | 彼得·德鲁克《为成果而管理》.md |
 | m006 | 彼得·德鲁克《卓有成效的管理者》.md |
 | m007 | 彼得·施瓦茨《长远的眼光》.md |
 | m008 | 彼得·F.德鲁克《管理的实践》Y.md |

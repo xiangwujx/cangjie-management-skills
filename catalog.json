@@ -97,5 +97,31 @@
       "cangjie-m004-start-small-stop-condition",
       "cangjie-m004-unexpected-success-mine"
     ]
+  },
+  "m005": {
+    "book": "彼得·德鲁克《为成果而管理》",
+    "skills": [
+      "cangjie-m005-abandon-while-succeeding",
+      "cangjie-m005-cost-result-pairing",
+      "cangjie-m005-customer-buys-differently",
+      "cangjie-m005-economic-chain-position",
+      "cangjie-m005-efficiency-vs-effectiveness",
+      "cangjie-m005-future-seed-unit",
+      "cangjie-m005-knowledge-work-results",
+      "cangjie-m005-legacy-cost-ceiling",
+      "cangjie-m005-new-unit-not-inherited",
+      "cangjie-m005-noncustomer-interview",
+      "cangjie-m005-opportunity-audit-meeting",
+      "cangjie-m005-outsider-observer-description",
+      "cangjie-m005-problem-to-opportunity-reframe",
+      "cangjie-m005-quarterly-external-calibration",
+      "cangjie-m005-resource-gravity-to-problems",
+      "cangjie-m005-result-area-not-product",
+      "cangjie-m005-result-area-pareto-matrix",
+      "cangjie-m005-results-live-outside",
+      "cangjie-m005-stop-doing-list",
+      "cangjie-m005-time-asset-allocation",
+      "cangjie-m005-zero-base-abandon-question"
+    ]
   }
 }
