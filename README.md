@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **13 本 / 267 个 Skill**；剩余 14 本未蒸馏，清单见文末。
+- 本次已完成 **14 本 / 284 个 Skill**；剩余 13 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：13 本（编号 m001–m013）
-- 已完成 Skill：267 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：14 本（编号 m001–m014）
+- 已完成 Skill：284 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -27,12 +27,12 @@
 | m011 | 戴尔·卡耐基《人性的弱点》 | m011-ask-instead-of-order, m011-ask-to-get-yes-socratic, m011-dont-argue-win-them, m011-drama-and-challenge, m011-emotional-labor-cost, m011-empathy-not-agreement, m011-field-check-before-tactics, m011-fight-zero-sum-with-procedure, m011-give-a-ladder, m011-goal-check-for-them-or-me, m011-letter-sequence-ask, m011-listen-before-you-speak, m011-marriage-seven-rules-double-direction, m011-nine-steps-change-without-resentment, m011-one-card-one-week, m011-praise-the-act-not-the-person, m011-protect-face-while-naming-fault, m011-remember-name-detail, m011-sequence-not-checklist, m011-start-from-their-gain, m011-stop-criticism, m011-true-praise-vs-flattery |
 | m012 | 费希尔、尤里《谈判力》 | m012-batna-power-source, m012-breaking-positional-bargaining, m012-express-empathy-technique, m012-interests-not-positions, m012-invent-options-before-judging, m012-jujitsu-with-uncooperative, m012-negotiate-their-negotiating, m012-objective-criteria-not-willpower, m012-prep-four-sheets, m012-procedure-when-zero-sum, m012-reject-bottom-line, m012-relation-field-people-problem-embedded, m012-separate-people-from-problem, m012-shared-pie-check, m012-single-text-procedure, m012-standard-selection-is-power, m012-weak-batna-trap |
 | m013 | 弗雷德里克·温斯洛·泰勒《科学管理原理》 | m013-attribution-order-system-first, m013-deskilling-risk-check, m013-differential-piece-rate, m013-exception-principle, m013-first-class-man-fit, m013-functional-foremanship, m013-gradual-not-transplant, m013-incentive-signal-design, m013-initiative-vs-science, m013-mental-revolution-increment, m013-metrics-gaming-audit, m013-plan-do-separation, m013-science-over-experience, m013-soldiering-is-system-not-sin, m013-standard-with-version-date, m013-taylor-loop-seven-steps, m013-time-study-standard-task, m013-tool-as-variable-experiment |
+| m014 | 高杉尚孝《麦肯锡问题分析与解决技巧》 | m014-action-plan-and-followup, m014-causal-confirmation, m014-expectation-state-audit, m014-five-step-flow-checklist, m014-ideal-type-target-setting, m014-importance-urgency-matrix, m014-mece-only-a-tool, m014-multiple-alternatives, m014-potential-type-prevent-and-respond, m014-problem-is-gap, m014-problem-vs-question, m014-restore-type-tasks, m014-satisficing-threshold, m014-scenario-analysis-scripts, m014-scqa-approach, m014-select-best-fit-not-best, m014-three-problem-types |
 
-## 待续书目（14 本，尚未蒸馏）
+## 待续书目（13 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m014 | 高杉尚孝《麦肯锡问题分析与解决技巧》.md |
 | m015 | 赫伯特·西蒙《管理行为》LY.md |
 | m016 | 亨利·法约尔《工业管理与一般管理》LY.md |
 | m017 | 亨利·明茨伯格《管理工作的本质》.md |

@@ -330,5 +330,27 @@
       "cangjie-m013-time-study-standard-task",
       "cangjie-m013-tool-as-variable-experiment"
     ]
+  },
+  "m014": {
+    "book": "高杉尚孝《麦肯锡问题分析与解决技巧》",
+    "skills": [
+      "cangjie-m014-action-plan-and-followup",
+      "cangjie-m014-causal-confirmation",
+      "cangjie-m014-expectation-state-audit",
+      "cangjie-m014-five-step-flow-checklist",
+      "cangjie-m014-ideal-type-target-setting",
+      "cangjie-m014-importance-urgency-matrix",
+      "cangjie-m014-mece-only-a-tool",
+      "cangjie-m014-multiple-alternatives",
+      "cangjie-m014-potential-type-prevent-and-respond",
+      "cangjie-m014-problem-is-gap",
+      "cangjie-m014-problem-vs-question",
+      "cangjie-m014-restore-type-tasks",
+      "cangjie-m014-satisficing-threshold",
+      "cangjie-m014-scenario-analysis-scripts",
+      "cangjie-m014-scqa-approach",
+      "cangjie-m014-select-best-fit-not-best",
+      "cangjie-m014-three-problem-types"
+    ]
   }
 }
