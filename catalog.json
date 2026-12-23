@@ -352,5 +352,30 @@
       "cangjie-m014-select-best-fit-not-best",
       "cangjie-m014-three-problem-types"
     ]
+  },
+  "m015": {
+    "book": "赫伯特·西蒙《管理行为》",
+    "skills": [
+      "cangjie-m015-authority-vs-influence",
+      "cangjie-m015-bounded-rationality-four-limits",
+      "cangjie-m015-communication-channels",
+      "cangjie-m015-decision-centerism-critique",
+      "cangjie-m015-decision-premises-five-mechanisms",
+      "cangjie-m015-efficiency-criterion-limits",
+      "cangjie-m015-fact-value-distinction",
+      "cangjie-m015-five-step-decision-procedure",
+      "cangjie-m015-habit-routine-economy",
+      "cangjie-m015-management-is-decision",
+      "cangjie-m015-means-ends-chain",
+      "cangjie-m015-mechanism-formula",
+      "cangjie-m015-mixed-proposition-split",
+      "cangjie-m015-organizational-equilibrium",
+      "cangjie-m015-organizational-identification",
+      "cangjie-m015-premise-audit-four-columns",
+      "cangjie-m015-principles-are-proverbs",
+      "cangjie-m015-satisficing-stop-rule",
+      "cangjie-m015-two-questions-decision-or-error",
+      "cangjie-m015-waldo-value-freedom-myth"
+    ]
   }
 }
