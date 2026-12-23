@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **1 本 / 19 个 Skill**；剩余 26 本未蒸馏，清单见文末。
+- 本次已完成 **2 本 / 40 个 Skill**；剩余 25 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：1 本（编号 m001–m001）
-- 已完成 Skill：19 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：2 本（编号 m001–m002）
+- 已完成 Skill：40 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -15,12 +15,12 @@
 | 编号 | 书名 · 作者 | skills |
 |---|---|---|
 | m001 | 阿吉里斯、舍恩《组织学习》 | m001-defensive-routines-detect, m001-deutero-learning-check, m001-diagnosis-invites-defense, m001-error-feedback-layer-check, m001-espoused-vs-in-use-theory, m001-fidelity-three-questions, m001-five-step-inquiry-loop, m001-keep-single-loop-mastery, m001-left-hand-column-exercise, m001-model-i-unilateral-control, m001-model-ii-bilateral-inquiry, m001-power-defines-error-blindspot, m001-safety-rules-before-inquiry, m001-single-vs-double-loop, m001-skilled-incompetence-trap, m001-skilled-unawareness-blindspot, m001-superstition-learning-warning, m001-three-element-action-structure, m001-training-cannot-fix-use-theory |
+| m002 | 埃德加·沙因《组织文化与领导力》 | m002-change-sequence-culture-as-result, m002-clinical-five-step-diagnosis, m002-consistency-check-behavior-wins, m002-culture-island-dialogue, m002-culture-not-climate, m002-dual-problem-checklist, m002-external-adaptation-five, m002-implantation-six-mechanisms, m002-internal-integration-six, m002-layers-not-renovation-order, m002-leader-as-prisoner, m002-multi-diagnostician-crosscheck, m002-reward-tells-culture, m002-single-scene-deep-description, m002-subculture-three-types, m002-subculture-translator-role, m002-three-level-inference, m002-unfreeze-condition-check, m002-warning-signals-of-decay, m002-whose-assumption-is-common-sense, m002-why-until-taken-for-granted |
 
-## 待续书目（26 本，尚未蒸馏）
+## 待续书目（25 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m002 | 埃德加·沙因《组织文化与领导力》LY.md |
 | m003 | 芭芭拉·明托《金字塔原理》LY.md |
 | m004 | 彼得·德鲁克《创新与企业家精神》.md |
 | m005 | 彼得·德鲁克《为成果而管理》.md |
