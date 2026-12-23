@@ -628,5 +628,28 @@
       "cangjie-m026-temptation-bundling",
       "cangjie-m026-two-minute-rule-easy"
     ]
+  },
+  "m027": {
+    "book": "詹姆斯·马奇《决策是如何产生的》",
+    "skills": [
+      "cangjie-m027-ambiguity-three-sources",
+      "cangjie-m027-bounded-attention",
+      "cangjie-m027-coalition-power",
+      "cangjie-m027-consequence-logic",
+      "cangjie-m027-decision-engineering",
+      "cangjie-m027-decision-makes-meaning",
+      "cangjie-m027-four-questions-diagnosis",
+      "cangjie-m027-garbage-can-four-streams",
+      "cangjie-m027-local-search",
+      "cangjie-m027-logic-of-appropriateness",
+      "cangjie-m027-loose-coupling",
+      "cangjie-m027-participation-instability",
+      "cangjie-m027-rule-as-encoded-experience",
+      "cangjie-m027-rule-evolution-four",
+      "cangjie-m027-rules-identity-situation",
+      "cangjie-m027-satisficing",
+      "cangjie-m027-solution-seeks-problem",
+      "cangjie-m027-team-vs-partnership"
+    ]
   }
 }
