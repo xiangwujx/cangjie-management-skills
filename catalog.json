@@ -424,5 +424,28 @@
       "cangjie-m017-ten-roles-map",
       "cangjie-m017-week-log-audit"
     ]
+  },
+  "m018": {
+    "book": "霍华德·加德纳《领导智慧》",
+    "skills": [
+      "cangjie-m018-attention-economy-audience",
+      "cangjie-m018-audience-agency-blindspot",
+      "cangjie-m018-audience-archaeology",
+      "cangjie-m018-direct-vs-indirect-leader",
+      "cangjie-m018-embodiment-check",
+      "cangjie-m018-embodiment-tragedy",
+      "cangjie-m018-failed-leaders-as-evidence",
+      "cangjie-m018-five-story-themes",
+      "cangjie-m018-five-year-old-audience",
+      "cangjie-m018-institutionalize-story",
+      "cangjie-m018-leadership-as-mind-communication",
+      "cangjie-m018-narrative-vs-management",
+      "cangjie-m018-nine-step-story-leadership",
+      "cangjie-m018-six-constants-checklist",
+      "cangjie-m018-story-audit-table",
+      "cangjie-m018-story-core-triplet",
+      "cangjie-m018-story-three-questions",
+      "cangjie-m018-three-guidelines"
+    ]
   }
 }
