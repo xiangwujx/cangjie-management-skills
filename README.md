@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **6 本 / 120 个 Skill**；剩余 21 本未蒸馏，清单见文末。
+- 本次已完成 **7 本 / 138 个 Skill**；剩余 20 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：6 本（编号 m001–m006）
-- 已完成 Skill：120 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：7 本（编号 m001–m007）
+- 已完成 Skill：138 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -20,12 +20,12 @@
 | m004 | 彼得·德鲁克《创新与企业家精神》 | m004-creative-imitation-late-mover, m004-customer-centric-limit, m004-demographics-look-ahead, m004-entrepreneur-as-risk-manager, m004-five-principles-three-taboos, m004-four-strategies-by-position, m004-idea-is-not-opportunity, m004-incongruity-change-business-definition, m004-industry-structure-shift, m004-institution-incentive-first, m004-market-is-scorecard, m004-new-business-separate, m004-new-knowledge-window, m004-niche-three-types, m004-opportunity-to-business-five-steps, m004-perception-sell-meaning, m004-process-need-gap, m004-service-institution-mission, m004-seven-sources-scan, m004-start-small-stop-condition, m004-unexpected-success-mine |
 | m005 | 彼得·德鲁克《为成果而管理》 | m005-abandon-while-succeeding, m005-cost-result-pairing, m005-customer-buys-differently, m005-economic-chain-position, m005-efficiency-vs-effectiveness, m005-future-seed-unit, m005-knowledge-work-results, m005-legacy-cost-ceiling, m005-new-unit-not-inherited, m005-noncustomer-interview, m005-opportunity-audit-meeting, m005-outsider-observer-description, m005-problem-to-opportunity-reframe, m005-quarterly-external-calibration, m005-resource-gravity-to-problems, m005-result-area-not-product, m005-result-area-pareto-matrix, m005-results-live-outside, m005-stop-doing-list, m005-time-asset-allocation, m005-zero-base-abandon-question |
 | m006 | 彼得·德鲁克《卓有成效的管理者》 | m006-boundary-conditions, m006-concentration-produces, m006-contribution-question, m006-contribution-three-domains, m006-decision-five-elements, m006-decision-starts-with-opinion, m006-disagreement-before-decision, m006-discipline-to-institution, m006-effectiveness-is-learnable, m006-effectiveness-not-efficiency-misread, m006-feedback-by-looking, m006-four-structural-barriers, m006-job-design-for-ordinary, m006-make-strength-productive, m006-manage-your-boss, m006-planned-abandonment-first, m006-priority-four-criteria, m006-three-candidates-before-appointment, m006-time-log-three-weeks, m006-time-three-steps |
+| m007 | 彼得·施瓦茨《长远的眼光》 | m007-dialogue-not-document, m007-drivers-mapping, m007-family-major-spending-scenario, m007-focus-question-first, m007-leading-indicator-dashboard, m007-official-future-audit, m007-predetermined-vs-uncertain, m007-robust-over-optimal, m007-scenario-as-learning, m007-scenario-implies-decision-matrix, m007-scenario-logic-self-consistent, m007-scenario-not-forecast, m007-scenario-not-strategy, m007-story-not-report, m007-systemic-shock-limit, m007-three-to-four-scenarios, m007-two-axis-matrix, m007-village-ten-year-scenario |
 
-## 待续书目（21 本，尚未蒸馏）
+## 待续书目（20 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m007 | 彼得·施瓦茨《长远的眼光》.md |
 | m008 | 彼得·F.德鲁克《管理的实践》Y.md |
 | m009 | 彼得·M.圣吉《第五项修炼》y.md |
 | m010 | 查尔斯·都希格《习惯的力量》.md |

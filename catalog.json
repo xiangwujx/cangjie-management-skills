@@ -148,5 +148,28 @@
       "cangjie-m006-time-log-three-weeks",
       "cangjie-m006-time-three-steps"
     ]
+  },
+  "m007": {
+    "book": "彼得·施瓦茨《长远的眼光》",
+    "skills": [
+      "cangjie-m007-dialogue-not-document",
+      "cangjie-m007-drivers-mapping",
+      "cangjie-m007-family-major-spending-scenario",
+      "cangjie-m007-focus-question-first",
+      "cangjie-m007-leading-indicator-dashboard",
+      "cangjie-m007-official-future-audit",
+      "cangjie-m007-predetermined-vs-uncertain",
+      "cangjie-m007-robust-over-optimal",
+      "cangjie-m007-scenario-as-learning",
+      "cangjie-m007-scenario-implies-decision-matrix",
+      "cangjie-m007-scenario-logic-self-consistent",
+      "cangjie-m007-scenario-not-forecast",
+      "cangjie-m007-scenario-not-strategy",
+      "cangjie-m007-story-not-report",
+      "cangjie-m007-systemic-shock-limit",
+      "cangjie-m007-three-to-four-scenarios",
+      "cangjie-m007-two-axis-matrix",
+      "cangjie-m007-village-ten-year-scenario"
+    ]
   }
 }
