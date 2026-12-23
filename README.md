@@ -1,0 +1,48 @@
+# 仓颉 Skill 库 · 管理与组织行为
+
+从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
+每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
+
+- 本次已完成 **1 本 / 19 个 Skill**；剩余 26 本未蒸馏，清单见文末。
+- 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
+- 已完成书籍：1 本（编号 m001–m001）
+- 已完成 Skill：19 个（每本 7 个为下限，实际多为 15–22 个）
+- 蒸馏日期：2026-12-23 起
+- 生成规范：见 `GEN_SPEC.md`
+
+## 已完成书目
+
+| 编号 | 书名 · 作者 | skills |
+|---|---|---|
+| m001 | 阿吉里斯、舍恩《组织学习》 | m001-defensive-routines-detect, m001-deutero-learning-check, m001-diagnosis-invites-defense, m001-error-feedback-layer-check, m001-espoused-vs-in-use-theory, m001-fidelity-three-questions, m001-five-step-inquiry-loop, m001-keep-single-loop-mastery, m001-left-hand-column-exercise, m001-model-i-unilateral-control, m001-model-ii-bilateral-inquiry, m001-power-defines-error-blindspot, m001-safety-rules-before-inquiry, m001-single-vs-double-loop, m001-skilled-incompetence-trap, m001-skilled-unawareness-blindspot, m001-superstition-learning-warning, m001-three-element-action-structure, m001-training-cannot-fix-use-theory |
+
+## 待续书目（26 本，尚未蒸馏）
+
+| 编号 | 文件 |
+|---|---|
+| m002 | 埃德加·沙因《组织文化与领导力》LY.md |
+| m003 | 芭芭拉·明托《金字塔原理》LY.md |
+| m004 | 彼得·德鲁克《创新与企业家精神》.md |
+| m005 | 彼得·德鲁克《为成果而管理》.md |
+| m006 | 彼得·德鲁克《卓有成效的管理者》.md |
+| m007 | 彼得·施瓦茨《长远的眼光》.md |
+| m008 | 彼得·F.德鲁克《管理的实践》Y.md |
+| m009 | 彼得·M.圣吉《第五项修炼》y.md |
+| m010 | 查尔斯·都希格《习惯的力量》.md |
+| m011 | 戴尔·卡耐基《人性的弱点》LY.md |
+| m012 | 费希尔、尤里《谈判力》LY.md |
+| m013 | 弗雷德里克·温斯洛·泰勒《科学管理原理》@.md |
+| m014 | 高杉尚孝《麦肯锡问题分析与解决技巧》.md |
+| m015 | 赫伯特·西蒙《管理行为》LY.md |
+| m016 | 亨利·法约尔《工业管理与一般管理》LY.md |
+| m017 | 亨利·明茨伯格《管理工作的本质》.md |
+| m018 | 霍华德·加德纳《领导智慧》.md |
+| m019 | 吉姆·柯林斯《从优秀到卓越》.md |
+| m020 | 罗宾斯、贾奇《组织行为学》y.md |
+| m021 | 迈克尔·波特《竞争优势》.md |
+| m022 | 迈克尔·波特《竞争战略》Y.md |
+| m023 | 切斯特·巴纳德《经理人员的职能》LY.md |
+| m024 | 瑞·达利欧《原则》LY.md |
+| m025 | 史蒂芬·柯维《高效能人士的七个习惯》LY.md |
+| m026 | 詹姆斯·克利尔《原子习惯》LY.md |
+| m027 | 詹姆斯·马奇《决策是如何产生的》SY.md |
