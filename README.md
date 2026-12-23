@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **25 本 / 483 个 Skill**；剩余 2 本未蒸馏，清单见文末。
+- 本次已完成 **26 本 / 500 个 Skill**；剩余 1 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：25 本（编号 m001–m025）
-- 已完成 Skill：483 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：26 本（编号 m001–m026）
+- 已完成 Skill：500 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -39,10 +39,10 @@
 | m023 | 切斯特·巴纳德《经理人员的职能》 | m023-authority-acceptance-four, m023-coalition-model-critique, m023-effectivenes-vs-efficiency-barnard, m023-formal-org-vs-crowd, m023-incentive-eight-types, m023-informal-org-three-functions, m023-manager-three-functions, m023-minimal-shared-goal, m023-org-as-cooperative-system, m023-organizational-vs-personal-personality, m023-persuasion-three-ways, m023-power-dimension-missing, m023-questioning-channel-keep, m023-strategic-factor, m023-three-elements-check, m023-willingness-inducement-burden, m023-zone-of-indifference |
 | m024 | 瑞·达利欧《原则》 | m024-algorithmize-principles, m024-believability-circularity, m024-believability-weighting, m024-culture-and-people-two-parts, m024-diagnose-human-or-design, m024-five-step-flow, m024-idea-meritocracy, m024-machine-view-designer-operator, m024-principle-from-pain, m024-principle-hierarchy, m024-radical-transparency, m024-radical-truth, m024-record-fact-first, m024-sample-of-one-critique, m024-tolerate-mistake-not-not-learning, m024-transparency-cost-bearer, m024-two-barriers-openness, m024-write-own-principles |
 | m025 | 史蒂芬·柯维《高效能人士的七个习惯》 | m025-begin-with-end-mission, m025-character-ethic-over-personality, m025-circle-of-influence, m025-daily-private-victory, m025-effectiveness-p-pc-balance, m025-emotional-bank-account, m025-empathic-listening, m025-first-things-first-quadrant, m025-habit-three-elements, m025-paradigm-before-behavior, m025-proactive-stimulus-gap, m025-sequence-cannot-skip, m025-sharpen-the-saw, m025-structure-blind-not-attitude, m025-third-alternative, m025-three-kinds-of-problems, m025-win-win-or-no-deal |
+| m026 | 詹姆斯·克利尔《原子习惯》 | m026-accountability-partner, m026-atomic-compound-1pct, m026-commitment-device, m026-design-needs-resources, m026-diagnose-weakest-link, m026-environment-over-willpower, m026-four-laws-inverse, m026-four-step-loop, m026-goldilocks-rule, m026-habit-plus-deliberate-practice, m026-identity-based-habit, m026-immediate-reward-tracking, m026-implementation-intention-stacking, m026-one-habit-per-month, m026-plateau-latent-potential, m026-temptation-bundling, m026-two-minute-rule-easy |
 
-## 待续书目（2 本，尚未蒸馏）
+## 待续书目（1 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m026 | 詹姆斯·克利尔《原子习惯》LY.md |
 | m027 | 詹姆斯·马奇《决策是如何产生的》SY.md |

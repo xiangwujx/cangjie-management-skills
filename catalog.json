@@ -606,5 +606,27 @@
       "cangjie-m025-three-kinds-of-problems",
       "cangjie-m025-win-win-or-no-deal"
     ]
+  },
+  "m026": {
+    "book": "詹姆斯·克利尔《原子习惯》",
+    "skills": [
+      "cangjie-m026-accountability-partner",
+      "cangjie-m026-atomic-compound-1pct",
+      "cangjie-m026-commitment-device",
+      "cangjie-m026-design-needs-resources",
+      "cangjie-m026-diagnose-weakest-link",
+      "cangjie-m026-environment-over-willpower",
+      "cangjie-m026-four-laws-inverse",
+      "cangjie-m026-four-step-loop",
+      "cangjie-m026-goldilocks-rule",
+      "cangjie-m026-habit-plus-deliberate-practice",
+      "cangjie-m026-identity-based-habit",
+      "cangjie-m026-immediate-reward-tracking",
+      "cangjie-m026-implementation-intention-stacking",
+      "cangjie-m026-one-habit-per-month",
+      "cangjie-m026-plateau-latent-potential",
+      "cangjie-m026-temptation-bundling",
+      "cangjie-m026-two-minute-rule-easy"
+    ]
   }
 }
