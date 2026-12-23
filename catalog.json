@@ -229,5 +229,34 @@
       "cangjie-m009-system-archetypes",
       "cangjie-m009-team-learning-dialogue"
     ]
+  },
+  "m010": {
+    "book": "查尔斯·都希格《习惯的力量》",
+    "skills": [
+      "cangjie-m010-cant-delete-only-replace",
+      "cangjie-m010-community-and-belief",
+      "cangjie-m010-craving-drives-habit",
+      "cangjie-m010-crisis-window-reshape",
+      "cangjie-m010-cue-cluster-not-single",
+      "cangjie-m010-cue-isolation-experiment",
+      "cangjie-m010-data-prediction-ethics",
+      "cangjie-m010-environment-design-over-willpower",
+      "cangjie-m010-find-the-real-reward",
+      "cangjie-m010-four-step-remake",
+      "cangjie-m010-goal-vs-habit-dual-system",
+      "cangjie-m010-habit-log-one-week",
+      "cangjie-m010-habit-loop-three-parts",
+      "cangjie-m010-habit-not-character",
+      "cangjie-m010-if-then-plan-key-moments",
+      "cangjie-m010-keystone-habit",
+      "cangjie-m010-relapse-means-loop-broken",
+      "cangjie-m010-responsibility-with-conditions",
+      "cangjie-m010-reward-not-pleasure",
+      "cangjie-m010-service-counter-run-three-trips",
+      "cangjie-m010-small-wins-fuel",
+      "cangjie-m010-student-night-phone-loop",
+      "cangjie-m010-weak-ties-diffusion",
+      "cangjie-m010-willpower-as-muscle-caution"
+    ]
   }
 }
