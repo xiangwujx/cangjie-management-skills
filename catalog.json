@@ -71,5 +71,31 @@
       "cangjie-m003-three-orders-choose-one",
       "cangjie-m003-vertical-question-answer"
     ]
+  },
+  "m004": {
+    "book": "彼得·德鲁克《创新与企业家精神》",
+    "skills": [
+      "cangjie-m004-creative-imitation-late-mover",
+      "cangjie-m004-customer-centric-limit",
+      "cangjie-m004-demographics-look-ahead",
+      "cangjie-m004-entrepreneur-as-risk-manager",
+      "cangjie-m004-five-principles-three-taboos",
+      "cangjie-m004-four-strategies-by-position",
+      "cangjie-m004-idea-is-not-opportunity",
+      "cangjie-m004-incongruity-change-business-definition",
+      "cangjie-m004-industry-structure-shift",
+      "cangjie-m004-institution-incentive-first",
+      "cangjie-m004-market-is-scorecard",
+      "cangjie-m004-new-business-separate",
+      "cangjie-m004-new-knowledge-window",
+      "cangjie-m004-niche-three-types",
+      "cangjie-m004-opportunity-to-business-five-steps",
+      "cangjie-m004-perception-sell-meaning",
+      "cangjie-m004-process-need-gap",
+      "cangjie-m004-service-institution-mission",
+      "cangjie-m004-seven-sources-scan",
+      "cangjie-m004-start-small-stop-condition",
+      "cangjie-m004-unexpected-success-mine"
+    ]
   }
 }
