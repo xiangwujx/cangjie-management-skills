@@ -400,5 +400,29 @@
       "cangjie-m016-stability-core-flex",
       "cangjie-m016-unity-of-command-vs-direction"
     ]
+  },
+  "m017": {
+    "book": "亨利·明茨伯格《管理工作的本质》",
+    "skills": [
+      "cangjie-m017-boundary-contact",
+      "cangjie-m017-craft-not-science",
+      "cangjie-m017-description-before-prescription",
+      "cangjie-m017-disturbance-handler",
+      "cangjie-m017-filter-over-amplifier",
+      "cangjie-m017-folklore-vs-facts",
+      "cangjie-m017-info-hub-connector",
+      "cangjie-m017-interruption-source-audit",
+      "cangjie-m017-meaning-blindspot",
+      "cangjie-m017-mis-fantasy",
+      "cangjie-m017-nine-minute-fragmentation",
+      "cangjie-m017-observation-effect-check",
+      "cangjie-m017-oral-media-primary",
+      "cangjie-m017-program-and-schedule",
+      "cangjie-m017-role-gap-check",
+      "cangjie-m017-role-vs-function-validity",
+      "cangjie-m017-small-sample-generalization",
+      "cangjie-m017-ten-roles-map",
+      "cangjie-m017-week-log-audit"
+    ]
   }
 }
