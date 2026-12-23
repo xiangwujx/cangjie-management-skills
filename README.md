@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **15 本 / 304 个 Skill**；剩余 12 本未蒸馏，清单见文末。
+- 本次已完成 **16 本 / 322 个 Skill**；剩余 11 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：15 本（编号 m001–m015）
-- 已完成 Skill：304 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：16 本（编号 m001–m016）
+- 已完成 Skill：322 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -29,12 +29,12 @@
 | m013 | 弗雷德里克·温斯洛·泰勒《科学管理原理》 | m013-attribution-order-system-first, m013-deskilling-risk-check, m013-differential-piece-rate, m013-exception-principle, m013-first-class-man-fit, m013-functional-foremanship, m013-gradual-not-transplant, m013-incentive-signal-design, m013-initiative-vs-science, m013-mental-revolution-increment, m013-metrics-gaming-audit, m013-plan-do-separation, m013-science-over-experience, m013-soldiering-is-system-not-sin, m013-standard-with-version-date, m013-taylor-loop-seven-steps, m013-time-study-standard-task, m013-tool-as-variable-experiment |
 | m014 | 高杉尚孝《麦肯锡问题分析与解决技巧》 | m014-action-plan-and-followup, m014-causal-confirmation, m014-expectation-state-audit, m014-five-step-flow-checklist, m014-ideal-type-target-setting, m014-importance-urgency-matrix, m014-mece-only-a-tool, m014-multiple-alternatives, m014-potential-type-prevent-and-respond, m014-problem-is-gap, m014-problem-vs-question, m014-restore-type-tasks, m014-satisficing-threshold, m014-scenario-analysis-scripts, m014-scqa-approach, m014-select-best-fit-not-best, m014-three-problem-types |
 | m015 | 赫伯特·西蒙《管理行为》 | m015-authority-vs-influence, m015-bounded-rationality-four-limits, m015-communication-channels, m015-decision-centerism-critique, m015-decision-premises-five-mechanisms, m015-efficiency-criterion-limits, m015-fact-value-distinction, m015-five-step-decision-procedure, m015-habit-routine-economy, m015-management-is-decision, m015-means-ends-chain, m015-mechanism-formula, m015-mixed-proposition-split, m015-organizational-equilibrium, m015-organizational-identification, m015-premise-audit-four-columns, m015-principles-are-proverbs, m015-satisficing-stop-rule, m015-two-questions-decision-or-error, m015-waldo-value-freedom-myth |
+| m016 | 亨利·法约尔《工业管理与一般管理》 | m016-ability-pyramid-by-level, m016-centralization-is-ratio, m016-control-independence, m016-discipline-as-agreement, m016-esprit-de-corps-against-divide, m016-five-elements-cycle, m016-five-step-org-diagnosis, m016-fourteen-principles-as-diagnosis, m016-initiative-fault-tolerance, m016-management-can-be-taught, m016-management-is-sixth-activity, m016-one-issue-one-owner, m016-order-and-equity, m016-plan-four-qualities, m016-principle-conflict-priority, m016-scalar-chain-gangplank, m016-stability-core-flex, m016-unity-of-command-vs-direction |
 
-## 待续书目（12 本，尚未蒸馏）
+## 待续书目（11 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m016 | 亨利·法约尔《工业管理与一般管理》LY.md |
 | m017 | 亨利·明茨伯格《管理工作的本质》.md |
 | m018 | 霍华德·加德纳《领导智慧》.md |
 | m019 | 吉姆·柯林斯《从优秀到卓越》.md |
