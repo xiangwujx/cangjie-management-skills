@@ -469,5 +469,51 @@
       "cangjie-m019-three-circle-subtraction",
       "cangjie-m019-truth-climate"
     ]
+  },
+  "m020": {
+    "book": "罗宾斯、贾奇《组织行为学》",
+    "skills": [
+      "cangjie-m020-big-five-predicts",
+      "cangjie-m020-constructive-vs-destructive-conflict",
+      "cangjie-m020-culture-three-layers",
+      "cangjie-m020-emotion-labor-surface-deep",
+      "cangjie-m020-equity-three-fairness",
+      "cangjie-m020-evidence-audit-three-questions",
+      "cangjie-m020-goal-setting-specific-difficult",
+      "cangjie-m020-groupthink-and-shift",
+      "cangjie-m020-lewin-three-stage",
+      "cangjie-m020-mbti-limits",
+      "cangjie-m020-motivation-self-determination",
+      "cangjie-m020-no-absolute-truth-contingency",
+      "cangjie-m020-ob-diagnosis-five-steps",
+      "cangjie-m020-ob-three-layers",
+      "cangjie-m020-perception-biases-heuristics",
+      "cangjie-m020-power-dependence",
+      "cangjie-m020-systematic-study-not-intuition",
+      "cangjie-m020-team-effectiveness-four"
+    ]
+  },
+  "m021": {
+    "book": "迈克尔·波特《竞争优势》",
+    "skills": [
+      "cangjie-m021-activity-granularity-arbitrary",
+      "cangjie-m021-attack-defense-strategy",
+      "cangjie-m021-buyer-two-standards",
+      "cangjie-m021-competitor-selection",
+      "cangjie-m021-cost-drivers-ten",
+      "cangjie-m021-cost-two-paths-reframe-vs-compress",
+      "cangjie-m021-differentiation-cost-check",
+      "cangjie-m021-fit-integration-test",
+      "cangjie-m021-linkage-analysis-lock",
+      "cangjie-m021-list-causation-unfalsifiable",
+      "cangjie-m021-position-vs-capability",
+      "cangjie-m021-relationship-real-vs-fake",
+      "cangjie-m021-scope-four-dimensions",
+      "cangjie-m021-segmentation-value-chain-diff",
+      "cangjie-m021-signal-thin-not-different",
+      "cangjie-m021-static-snapshot-limits",
+      "cangjie-m021-stuck-in-the-middle",
+      "cangjie-m021-value-chain-nine-activities"
+    ]
   }
 }
