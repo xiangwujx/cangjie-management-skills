@@ -561,5 +561,28 @@
       "cangjie-m023-willingness-inducement-burden",
       "cangjie-m023-zone-of-indifference"
     ]
+  },
+  "m024": {
+    "book": "瑞·达利欧《原则》",
+    "skills": [
+      "cangjie-m024-algorithmize-principles",
+      "cangjie-m024-believability-circularity",
+      "cangjie-m024-believability-weighting",
+      "cangjie-m024-culture-and-people-two-parts",
+      "cangjie-m024-diagnose-human-or-design",
+      "cangjie-m024-five-step-flow",
+      "cangjie-m024-idea-meritocracy",
+      "cangjie-m024-machine-view-designer-operator",
+      "cangjie-m024-principle-from-pain",
+      "cangjie-m024-principle-hierarchy",
+      "cangjie-m024-radical-transparency",
+      "cangjie-m024-radical-truth",
+      "cangjie-m024-record-fact-first",
+      "cangjie-m024-sample-of-one-critique",
+      "cangjie-m024-tolerate-mistake-not-not-learning",
+      "cangjie-m024-transparency-cost-bearer",
+      "cangjie-m024-two-barriers-openness",
+      "cangjie-m024-write-own-principles"
+    ]
   }
 }
