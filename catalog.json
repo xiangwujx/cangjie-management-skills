@@ -285,5 +285,27 @@
       "cangjie-m011-stop-criticism",
       "cangjie-m011-true-praise-vs-flattery"
     ]
+  },
+  "m012": {
+    "book": "费希尔、尤里《谈判力》",
+    "skills": [
+      "cangjie-m012-batna-power-source",
+      "cangjie-m012-breaking-positional-bargaining",
+      "cangjie-m012-express-empathy-technique",
+      "cangjie-m012-interests-not-positions",
+      "cangjie-m012-invent-options-before-judging",
+      "cangjie-m012-jujitsu-with-uncooperative",
+      "cangjie-m012-negotiate-their-negotiating",
+      "cangjie-m012-objective-criteria-not-willpower",
+      "cangjie-m012-prep-four-sheets",
+      "cangjie-m012-procedure-when-zero-sum",
+      "cangjie-m012-reject-bottom-line",
+      "cangjie-m012-relation-field-people-problem-embedded",
+      "cangjie-m012-separate-people-from-problem",
+      "cangjie-m012-shared-pie-check",
+      "cangjie-m012-single-text-procedure",
+      "cangjie-m012-standard-selection-is-power",
+      "cangjie-m012-weak-batna-trap"
+    ]
   }
 }
