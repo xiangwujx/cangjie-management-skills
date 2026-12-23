@@ -3,10 +3,10 @@
 从「名著简牍」管理与组织行为批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **8 本 / 162 个 Skill**；剩余 19 本未蒸馏，清单见文末。
+- 本次已完成 **9 本 / 186 个 Skill**；剩余 18 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\管理与组织行为\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：8 本（编号 m001–m008）
-- 已完成 Skill：162 个（每本 7 个为下限，实际多为 15–22 个）
+- 已完成书籍：9 本（编号 m001–m009）
+- 已完成 Skill：186 个（每本 7 个为下限，实际多为 15–22 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -22,12 +22,12 @@
 | m006 | 彼得·德鲁克《卓有成效的管理者》 | m006-boundary-conditions, m006-concentration-produces, m006-contribution-question, m006-contribution-three-domains, m006-decision-five-elements, m006-decision-starts-with-opinion, m006-disagreement-before-decision, m006-discipline-to-institution, m006-effectiveness-is-learnable, m006-effectiveness-not-efficiency-misread, m006-feedback-by-looking, m006-four-structural-barriers, m006-job-design-for-ordinary, m006-make-strength-productive, m006-manage-your-boss, m006-planned-abandonment-first, m006-priority-four-criteria, m006-three-candidates-before-appointment, m006-time-log-three-weeks, m006-time-three-steps |
 | m007 | 彼得·施瓦茨《长远的眼光》 | m007-dialogue-not-document, m007-drivers-mapping, m007-family-major-spending-scenario, m007-focus-question-first, m007-leading-indicator-dashboard, m007-official-future-audit, m007-predetermined-vs-uncertain, m007-robust-over-optimal, m007-scenario-as-learning, m007-scenario-implies-decision-matrix, m007-scenario-logic-self-consistent, m007-scenario-not-forecast, m007-scenario-not-strategy, m007-story-not-report, m007-systemic-shock-limit, m007-three-to-four-scenarios, m007-two-axis-matrix, m007-village-ten-year-scenario |
 | m008 | 彼得·F.德鲁克《管理的实践》 | m008-automation-judgment-not-machine, m008-classic-three-questions, m008-create-the-customer, m008-eight-goal-areas, m008-employee-as-resource-not-cost, m008-federal-decentralization, m008-five-step-self-check, m008-hire-the-whole-person, m008-integrity-first-qualification, m008-manager-as-expensive-resource, m008-manager-development-by-work, m008-mbo-vs-kpi-distortion, m008-mission-decade-reask, m008-nonprofit-translation, m008-organ-not-machine, m008-outside-results-inside-cost, m008-profit-as-test-not-purpose, m008-sears-theory-must-update, m008-self-as-enterprise, m008-span-of-managerial-responsibility, m008-spirit-makes-ordinary-extraordinary, m008-structure-follows-strategy, m008-three-tasks-of-management, m008-two-basic-functions-marketing-innovation |
+| m009 | 彼得·M.圣吉《第五项修炼》 | m009-advocacy-inquiry-balance, m009-bear-game-structure-not-person, m009-boiled-frog-slow-change, m009-commitment-vs-compliance, m009-creative-tension, m009-defensive-routines-in-team, m009-events-patterns-structure, m009-feedback-delay-and-early-warning, m009-five-disciplines-one-steel-plate, m009-growth-limit, m009-ladder-of-inference, m009-learning-org-not-training-dept, m009-learning-what-direction, m009-left-hand-column, m009-manager-roles-designer-teacher, m009-mental-models-mirror, m009-personal-mastery-definition, m009-seven-learning-disabilities, m009-shared-vision-from-personal, m009-shifting-the-burden, m009-structural-conflict, m009-suspend-assumptions, m009-system-archetypes, m009-team-learning-dialogue |
 
-## 待续书目（19 本，尚未蒸馏）
+## 待续书目（18 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m009 | 彼得·M.圣吉《第五项修炼》y.md |
 | m010 | 查尔斯·都希格《习惯的力量》.md |
 | m011 | 戴尔·卡耐基《人性的弱点》LY.md |
 | m012 | 费希尔、尤里《谈判力》LY.md |
