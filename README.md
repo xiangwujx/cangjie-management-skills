@@ -10,6 +10,9 @@
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
+- 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
+- 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
+
 ## 已完成书目
 
 | 编号 | 书名 · 作者 | skills |
